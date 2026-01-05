@@ -66,21 +66,4 @@ generated_project/
 
 The generated project will be created inside the generated_project/ folder.
 
-📌 Notes
 
-Generated code may require minor manual fixes depending on prompt complexity
-
-This project focuses on agent orchestration, not UI polish
-
-
----
-
-✅ **Now you can directly commit and push to GitHub.**  
-This README is **professional, clear, and resume-safe**.
-
-If you want next:
-- GitHub repo name suggestion  
-- Resume bullet point  
-- Project description for LinkedIn  
-
-Just say the word 🚀
